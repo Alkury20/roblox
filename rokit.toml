@@ -1,0 +1,5 @@
+# This file lists tools managed by Rokit (https://github.com/rojo-rbx/rokit).
+# To install all tools: rokit install
+
+[tools]
+rojo = "rojo-rbx/rojo@7.6.1"

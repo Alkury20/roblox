@@ -1,0 +1,51 @@
+{
+  "name": "MiningCompanySimulator",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Modules": {
+        "$path": "src/ReplicatedStorage/Modules"
+      },
+      "Shared": {
+        "$path": "src/ReplicatedStorage/Shared"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "GetState": {
+          "$className": "RemoteFunction"
+        },
+        "StateUpdated": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+
+    "ServerScriptService": {
+      "WorldSetup": {
+        "$path": "src/server/00_WorldSetup.server.lua"
+      },
+      "Init": {
+        "$path": "src/server/Init.server.lua"
+      },
+      "Main": {
+        "$path": "src/server/Main.server.lua"
+      },
+      "Diagnostics": {
+        "$path": "src/server/Diagnostics.server.lua"
+      }
+    },
+
+    "StarterGui": {
+      "MiningUI": {
+        "$path": "src/gui/MiningUI"
+      }
+    },
+
+    "Workspace": {
+      "BuildMap": {
+        "$path": "src/Workspace/BuildMap.server.lua"
+      }
+    }
+  }
+}
